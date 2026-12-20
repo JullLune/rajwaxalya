@@ -1,0 +1,57 @@
+{
+  "version": "0.5",
+  "original": "NECA_Portable.html",
+  "compression": "gzip",
+  "original_bytes": 27203712,
+  "sha256": "f6f0b545eacb7c9cb24d4cf6cd0779d20f37a04e25c43801ce623f64b00631e7",
+  "parts": [
+    {
+      "file": "part-00.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-01.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-02.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-03.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-04.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-05.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-06.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-07.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-08.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-09.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-10.bin",
+      "size": 1200000
+    },
+    {
+      "file": "part-11.bin",
+      "size": 389573
+    }
+  ]
+}
